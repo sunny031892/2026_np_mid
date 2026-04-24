@@ -1,7 +1,7 @@
 # Network Programming Midterm
 
 ## 1. 怎麼編譯
-這份作業是在 Linux 環境下測試的，直接用 `gcc` 編譯：
+使用 `gcc` 編譯：
 
 ```bash
 gcc chat_server.c -o chat_server
