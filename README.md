@@ -33,6 +33,8 @@ gcc chat_client.c -o chat_client
 **基礎要求：**
  * 實作了基本的 TCP Chat Server 跟 Client。
  * Server 端有使用 select() 來處理 I/O multiplexing，所以可以同時讓多個 Client 連線，而且只要有人傳訊息，就會廣播給線上所有人。
+
+
 **額外加分功能 (Bonus)：**
 為了讓聊天室比較好用，我多寫了幾個小功能：
  1. **上線提示**：有新的人連進來時，Server 會自動廣播系統訊息 (例如：>>> [System]: Sunny has joined the chat! <<<) 讓大家知道。
